@@ -1,0 +1,23 @@
+# Android Studio
+.idea/
+*.iml
+.gradle/
+local.properties
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Signing keys
+*.jks
+*.keystore
+
+# iOS
+DerivedData/
+xcuserdata/
+
+# System files
+.DS_Store
+Thumbs.db
